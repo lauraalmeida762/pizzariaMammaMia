@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Fira+Code:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Italiana", "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --color-brand-red-dark: #7f1d1d;
+  --color-brand-red: #991b1b;
+  --color-brand-red-light: #fee2e2;
+  --color-brand-green-dark: #166534;
+  --color-brand-green: #15803d;
+  --color-brand-green-light: #dcfce7;
+  --color-brand-gold: #b45309;
+  --color-brand-gold-dark: #78350f;
+  --color-brand-cream: #fafaf9;
+}
+
+/* Base resets & Custom animations */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #fafaf9;
+  color: #1c1917;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.font-serif-ital {
+  font-family: var(--font-serif);
+}
+
+/* Animations helpers */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5ece1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5a059;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9e7d3b;
+}
