@@ -1,0 +1,6 @@
+{
+  "name": "Pizzaria MammaMia",
+  "description": "Site oficial e sistema de pedidos online da Pizzaria MammaMia: tradição, sabor e ingredientes selecionados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
